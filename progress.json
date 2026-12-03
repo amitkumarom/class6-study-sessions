@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastSaved": "2026-12-01T13:55:36.410Z",
+  "lastSaved": "2026-12-03T13:57:23.497Z",
   "device": "Desktop",
   "scores": {
     "icse_w01_mon_m": {
@@ -1563,6 +1563,20 @@
       "totalQ": 20,
       "lastDate": "2026-11-23",
       "label": "Biology"
+    },
+    "icse_w10_sun_f": {
+      "attempts": 2,
+      "bestScore": 13,
+      "totalQ": 15,
+      "lastDate": "2026-12-03",
+      "label": "French"
+    },
+    "icse_w10_sun_mx": {
+      "attempts": 2,
+      "bestScore": 18,
+      "totalQ": 20,
+      "lastDate": "2026-11-23",
+      "label": "Mixed Quiz"
     }
   }
 }
